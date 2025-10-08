@@ -1,0 +1,1 @@
+export default function Page(){return (<main style={{color:'white'}}>Project files rebuilt. Replace with full ZIP if needed.</main>)}
